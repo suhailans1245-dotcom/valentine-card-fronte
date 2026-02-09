@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.card {
+  background: #fbfafa;
+  padding: 40px;
+  width: 300px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#card {
+  z-index: 1;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d62839;
+}
+
+.login-box {
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: hotpink;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.signup-link {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.signup-link a {
+  color: hotpink;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.signup-link {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.signup-link a {
+  color: rgb(251, 96, 173);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-100vh); }
+}
+
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  z-index: 1;         
+  pointer-events: none; 
+
+  overflow: hidden;
+   position: absolute;
+  font-size: 22px;
+  opacity: 0.4;
+  animation: floatUp 8s linear infinite;
+}
+
+.card {
+  position: relative;
+  z-index: 10;
+}
+
+#motion-layer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.motion-item {
+  position: absolute;
+  bottom: -50px;
+  font-size: 22px;
+  opacity: 0.5;
+  animation: moveUp linear forwards;
+}
+
+@keyframes moveUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-120vh);
+  }
+}
+
+@keyframes moveUp {
+  from {
+    transform: translateY(0) translateX(0);
+  }
+  to {
+    transform: translateY(-120vh) translateX(40px);
+  }
+}
+
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.scroll {
+  position: absolute;
+  inset: 0;
+  background-image: url("hearts.png"); 
+  background-repeat: repeat;
+  background-size: 120px;
+  animation: move 20s linear infinite;
+}
+
+.scroll:nth-child(2) {
+  top: 100%;
+}
+
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+
+
+
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ff9a9e;
+}
+
+.users-container {
+  box-shadow:0 40px 20px rgba(0,0,0,0.2);
+  width: 400px;
+  margin: 50px auto;
+  background: rgb(222, 193, 193);
+  padding: 20px;
+  border-radius: 22px;
+  text-align: center;
+}
+
+.add-btn {
+  margin-bottom: 15px;
+  padding: 10px 16px;
+  background: hotpink;
+  color: rgb(244, 240, 240);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #d6cfcf;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
